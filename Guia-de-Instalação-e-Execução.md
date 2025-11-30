@@ -18,7 +18,7 @@ Siga estes passos para rodar o projeto **LevelRH** localmente.
 ```bash
 npm install -g firebase-tools
 ```
-**1. Clonando o repositório**
+##1. Clonando o repositório**
 
 ```bash
 git clone https://github.com/gustavoKutzke/tcc.git
