@@ -99,3 +99,8 @@ cd ..
 
 
 <img width="556" height="259" alt="Screenshot_12" src="https://github.com/user-attachments/assets/7c445c0e-964a-4298-9c91-61b65d4277e9" />
+
+### Exemplo de saída da suíte de testes do Frontend:
+<img width="779" height="166" alt="Screenshot_13" src="https://github.com/user-attachments/assets/cf410e16-d33d-4986-a3a2-724923ce45e5" />
+
+
