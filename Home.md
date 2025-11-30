@@ -42,6 +42,6 @@ uma experiência de evolução contínua.
 - **[Guia de Instalação](https://github.com/gustavoKutzke/tcc/wiki/Guia-de-Instala%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)** – Como rodar o frontend localmente.
 - **[Arquitetura da Aplicação](https://github.com/gustavoKutzke/tcc/wiki/ARQUITETURA)** – Diagrama e descrição das camadas (Frontend, Services, Firebase, Cloud Functions).  
 - **[Testes](https://github.com/gustavoKutzke/tcc/wiki/TESTES)** – Como executar e interpretar os testes automatizados (frontend e Cloud Functions).
-- **[Regras de Negócio e Gamificação](docs/regras-gamificacao.md)** – Detalhes sobre XP, níveis, missões e conquistas.
-- **[Repositório do Backend (Cloud Functions)](functions/README.md)** – Documentação específica das funções de backend.
+- **[RFC]** 
+
 
